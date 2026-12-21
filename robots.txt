@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hypercasting.github.io/naver-blog/sitemap.xml
